@@ -1,0 +1,50 @@
+services:
+  auth:
+    build: ./auth
+    ports:
+      - "3001:3000"
+
+  users:
+    build: ./users
+    ports:
+      - "3002:3000"
+
+  orders:
+    build: ./orders
+    ports:
+      - "3003:3000"
+
+  payments:
+    build: ./payments
+    ports:
+      - "3004:3000"
+
+  inventory:
+    build: ./inventory
+    ports:
+      - "3005:3000"
+
+  notifications:
+    build: ./notifications
+    ports:
+      - "3006:3000"
+
+  reports:
+    build: ./reports
+    ports:
+      - "3007:3000"
+
+  gateway:
+    build: ./gateway
+    ports:
+      - "3008:3000"
+
+  search:
+    build: ./search
+    ports:
+      - "3009:3000"
+
+  analytics:
+    build: ./analytics
+    ports:
+      - "3010:3000"
